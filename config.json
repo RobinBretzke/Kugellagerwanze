@@ -1,0 +1,16 @@
+
+
+{
+    "Lager":[
+        {"Index":0, "Norm":"FAG B7005-C-T-P4S-UL",  "D":36, "d":5, "n":13 , "theta":15 },
+        {"Index":1, "Norm":"S 6005 TXM P4",  "D":36, "d":6.35, "n":15 , "theta":25 },
+        {"Index":2, "Norm":"Hy KH 6005 2RZ C TA P4+", "D":36, "d":5.56, "n":17 , "theta":17 },
+        {"Index":3, "Norm":"S 61905 C TA P4+ ", "D":33.5, "d":4.762, "n":17 , "theta":15 },
+        {"Index":4, "Norm":"CEROBEAR S106830", "D":33.5, "d":5, "n":16 , "theta":0 },
+        {"Index":5, "Norm":"7005 CE/HCP4ADGA", "D":36, "d":6.35, "n":14 , "theta":15 },
+        {"Index":6, "Norm":"6005TB.P63", "D":36, "d":5, "n":10 , "theta":0 },
+        {"Index":7, "Norm":"FAG 535232B", "D":36, "d":5, "n":14 , "theta":0 },
+        {"Index":8, "Norm":"NU1005-XL-MNCG3005-V1-FAG", "D":36, "d":5, "n": 5, "theta": 0}
+    
+    ]
+}
